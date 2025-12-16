@@ -1,0 +1,9 @@
+{
+  "id": 1,
+  "name": "山田太郎",
+  "email": "yamada@example.com",
+  "age": 30,
+  "createdAt": "2023-01-01T00:00:00Z",
+  "updatedAt": "2024-01-01T00:00:00Z"
+}
+

@@ -1,0 +1,69 @@
+{
+  "routes": [
+    {
+      "path": "/api/users/:id",
+      "method": "GET",
+      "statusCode": 200,
+      "response": {
+        "type": "file",
+        "path": "./responses/user.json"
+      }
+    },
+    {
+      "path": "/api/users",
+      "method": "GET",
+      "statusCode": 200,
+      "response": {
+        "type": "file",
+        "path": "./responses/users.json"
+      }
+    },
+    {
+      "path": "/api/users",
+      "method": "POST",
+      "statusCode": 201,
+      "response": {
+        "type": "object",
+        "data": {
+          "id": 1,
+          "name": "新規ユーザー",
+          "email": "newuser@example.com",
+          "createdAt": "2024-01-01T00:00:00Z"
+        }
+      }
+    },
+    {
+      "path": "/api/users/:id",
+      "method": "PUT",
+      "statusCode": 200,
+      "response": {
+        "type": "object",
+        "data": {
+          "id": ":id",
+          "name": "更新されたユーザー",
+          "email": "updated@example.com",
+          "updatedAt": "2024-01-01T00:00:00Z"
+        }
+      }
+    },
+    {
+      "path": "/api/users/:id",
+      "method": "DELETE",
+      "statusCode": 204,
+      "response": {
+        "type": "object",
+        "data": null
+      }
+    },
+    {
+      "path": "/api/posts/:id",
+      "method": "GET",
+      "statusCode": 200,
+      "response": {
+        "type": "file",
+        "path": "./responses/post.json"
+      }
+    }
+  ]
+}
+

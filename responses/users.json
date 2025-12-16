@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "name": "山田太郎",
+    "email": "yamada@example.com",
+    "age": 30
+  },
+  {
+    "id": 2,
+    "name": "佐藤花子",
+    "email": "sato@example.com",
+    "age": 25
+  },
+  {
+    "id": 3,
+    "name": "鈴木一郎",
+    "email": "suzuki@example.com",
+    "age": 35
+  }
+]
+
